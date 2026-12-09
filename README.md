@@ -1,7 +1,7 @@
-# tetris_game_play
+# TETRIS PYTHON3
 
 
-TETRIS PYTHON3
+
 
 ---- ENG
 
